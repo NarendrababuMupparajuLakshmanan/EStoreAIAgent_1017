@@ -33,3 +33,4 @@ D:\EStoreAIAgent_1017\EStoreAI_1017\Services\Products\EStoreProduct.Application\
 D:\EStoreAIAgent_1017\EStoreAI_1017\Services\Products\EStoreProduct.Application\obj\Debug\net10.0\refint\EStoreProduct.Application.dll
 D:\EStoreAIAgent_1017\EStoreAI_1017\Services\Products\EStoreProduct.Application\obj\Debug\net10.0\EStoreProduct.Application.pdb
 D:\EStoreAIAgent_1017\EStoreAI_1017\Services\Products\EStoreProduct.Application\obj\Debug\net10.0\ref\EStoreProduct.Application.dll
+D:\EStoreAIAgent_1017\EStoreAI_1017\Services\Products\EStoreProduct.Application\obj\Debug\net10.0\EStoreProduct.Application.sourcelink.json

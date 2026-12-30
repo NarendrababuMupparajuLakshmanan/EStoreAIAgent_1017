@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EStoreProduct.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3f662f7e66cac32574578a0c7ee2c4bacb1e5535")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3a09c098ca4b9c103a84845225e2f67d5ebe96b3")]
 [assembly: System.Reflection.AssemblyProductAttribute("EStoreProduct.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EStoreProduct.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

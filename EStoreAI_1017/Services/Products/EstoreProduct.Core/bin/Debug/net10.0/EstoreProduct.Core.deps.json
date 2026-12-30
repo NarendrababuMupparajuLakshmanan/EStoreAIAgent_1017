@@ -21,8 +21,7 @@
         "runtime": {
           "lib/net5.0/Microsoft.AspNetCore.Http.Features.dll": {
             "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.0.1722.21507",
-            "localPath": "Microsoft.AspNetCore.Http.Features.dll"
+            "fileVersion": "5.0.1722.21507"
           }
         }
       },
@@ -30,8 +29,7 @@
         "runtime": {
           "lib/netcoreapp3.0/Microsoft.Extensions.Primitives.dll": {
             "assemblyVersion": "5.0.0.0",
-            "fileVersion": "5.0.521.16609",
-            "localPath": "Microsoft.Extensions.Primitives.dll"
+            "fileVersion": "5.0.521.16609"
           }
         }
       }

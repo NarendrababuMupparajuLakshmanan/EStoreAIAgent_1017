@@ -24,4 +24,5 @@ D:\EStoreAIAgent_1017\EStoreAI_1017\Services\Products\EstoreProduct.Core\obj\Deb
 D:\EStoreAIAgent_1017\EStoreAI_1017\Services\Products\EstoreProduct.Core\obj\Debug\net10.0\refint\EstoreProduct.Core.dll
 D:\EStoreAIAgent_1017\EStoreAI_1017\Services\Products\EstoreProduct.Core\obj\Debug\net10.0\EstoreProduct.Core.pdb
 D:\EStoreAIAgent_1017\EStoreAI_1017\Services\Products\EstoreProduct.Core\obj\Debug\net10.0\ref\EstoreProduct.Core.dll
+D:\EStoreAIAgent_1017\EStoreAI_1017\Services\Products\EstoreProduct.Core\obj\Debug\net10.0\EstoreProduct.Core.sourcelink.json
 D:\EStoreAIAgent_1017\EStoreAI_1017\Services\Products\EstoreProduct.Core\obj\Debug\net10.0\EstorePr.D71CAF26.Up2Date
