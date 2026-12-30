@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>92192cdf-c6f8-47d4-901b-90d40d7421bb</UserSecretsId>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="10.0.15" />
+		<PackageReference Include="Swashbuckle.AspNetCore.SwaggerGen" Version="10.3.1" />
+		<PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.3.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\EStoreProduct.Application\EStoreProduct.Application.csproj" />
+		<ProjectReference Include="..\EstoreProduct.Core\EstoreProduct.Core.csproj" />
+		<ProjectReference Include="..\EStoreProduct.Infrastructure\EStoreProduct.Infrastructure.csproj" />
+	</ItemGroup>
+
+
+
+</Project>
